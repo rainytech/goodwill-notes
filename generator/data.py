@@ -244,7 +244,7 @@ ch(C11, "accounting-equation", "CBSE Class 11 Accounting Equation Solved Questio
 
 ch(C11, "accounts-from-incomplete-records", "CBSE Class 11 Accounts from Incomplete Records (Single Entry System) Solved PDF",
    "CBSE Class 11 Accountancy – Accounts from Incomplete Records (Single Entry System) Solved Questions (PDF)",
-   "CBSE Class 11 Single Entry System solved PDF: T.S. Grewal Accounts from Incomplete Records practical questions 1 to 10, Statement of Affairs and profit.",
+   "CBSE Class 11 Single Entry System solved PDF: T.S. Grewal Accounts from Incomplete Records practical questions 1 to 19, Statement of Affairs and profit.",
    "T.S. Grewal practical questions on Accounts from Incomplete Records (Single Entry System), solved step by step: capital by the Statement of Affairs, missing figures of capital, drawings and profit, and the Statement of Profit or Loss.",
    ["Capital = Total Assets − External Liabilities, found through the Statement of Affairs.",
     "Profit = Closing Capital + Drawings − Additional Capital − Opening Capital.",
@@ -252,7 +252,8 @@ ch(C11, "accounts-from-incomplete-records", "CBSE Class 11 Accounts from Incompl
     "Goods withdrawn by the proprietor are added to drawings at cost, not at selling price.",
     "Money from the sale of personal assets brought into the business is additional capital.",
     "Depreciation and other adjustments are deducted from the profit found by comparing capitals."],
-   [("1TRL8NbTZXXowCqOwyTv3DmIFYGNwyX3v","T.S. Grewal Practical Questions 1 to 10 – Single Entry System","Statement of Affairs, additional capital, drawings and profit as missing figures, goods withdrawn at cost, and Statement of Profit or Loss with depreciation (Arun, Rajiv, Pankaj, Sunil, Krishan, Muneesh, Sarvesh).","2026-11-26","")])
+   [("1V6SBvo4HxpIP5bsq36qU5su0WdswnxIp","T.S. Grewal Practical Questions 11 to 19 – Single Entry System","Opening and closing Statement of Affairs, profit with depreciation, provision for doubtful debts, outstanding interest on loan and outstanding rent, bank overdraft as a liability, and Adjusted Statement of Affairs (Mahesh, Swastik, Kuldeep, Abhay, Kavish, Akashdeep, Uma Sankar).","2026-11-28",""),
+    ("1TRL8NbTZXXowCqOwyTv3DmIFYGNwyX3v","T.S. Grewal Practical Questions 1 to 10 – Single Entry System","Statement of Affairs, additional capital, drawings and profit as missing figures, goods withdrawn at cost, and Statement of Profit or Loss with depreciation (Arun, Rajiv, Pankaj, Sunil, Krishan, Muneesh, Sarvesh).","2026-11-26","")])
 
 # ---------------- KERALA PLUS TWO ----------------
 KL = "kerala-plus-two-accountancy"
@@ -550,6 +551,18 @@ ch(M6, "cost-sheet-tender-quotation", "MGU B.Com 6th Sem Cost Sheet, Tender and 
     ("1G-yXx9Xk3-clCVwEOs8kADhYnV8FOcp2","Tender or Quotation – Dr. Jayan Questions 13 and 14 and Illustration 17","National Ltd. and Alpha Manufacturing Company (profit 20% on selling price) and Samsung India Ltd. (revised overhead rates for a new model, same profit rate on selling price): cost sheet, overhead absorption rates and quotation price.","2026-11-22",""),
     ("1j817Wx-9-O-fMTKaZrJeaJ_6mS6dNVoR","Cost Sheet and Quotation Price – Illustration 11 and Dr. Jayan Question 9","Voltas Air Conditioners Ltd. (profit 12½% on selling price) and Cooling India Ltd. (profit 20% on selling price): cost sheet, overhead absorption rates and quotation price.","2026-11-21","")])
 
+ch(M6, "job-costing-batch-costing-ebq", "MGU B.Com 6th Sem Job Costing and Batch Costing (EBQ) Solved PDF",
+   "MGU B.Com Honours 6th Semester – Job Costing and Batch Costing (EBQ) Solved Questions (PDF)",
+   "Job costing and batch costing solved PDF for MGU B.Com Honours 6th semester: job cost sheet, overhead rates per labour hour and Economic Batch Quantity.",
+   "Solved illustrations and practical problems on specific order costing for MGU B.Com Honours 6th semester Cost Accounting: job cost sheets with department-wise variable overheads and fixed overheads absorbed on labour hours, price to give a profit on selling price, and Economic Batch Quantity with the interval between runs.",
+   ["In job costing, the cost of each job is collected separately on a job cost sheet.",
+    "Overhead rate per labour hour = Overheads ÷ Labour hours; apply it only to the hours worked on the job.",
+    "Profit of 25% on selling price is one-third of cost; profit of 20% on selling price is one-fourth of cost.",
+    "EBQ = square root of (2 × Annual demand × Set-up cost per batch ÷ Carrying cost per unit per year).",
+    "When interest is given, carrying cost per unit = Cost of manufacture per unit × Rate of interest; add storage cost per unit if given.",
+    "Monthly demand or monthly holding cost must be converted to an annual figure before using the EBQ formula."],
+   [("1kjuf4UPe1Cfmi394Me4_hJy1tQvA5wkm","Job Costing and Batch Costing (EBQ) – Illustrations 2, 6, 7, 13, 14 and 15 and Practical Problems 2, 3, 10, 11, 12, 14, 15 and 16","Job cost sheets for Job Nos. 777, 707, 303 and 101 (profit, selling price and profit percentage), and EBQ, interval between runs and minimum inventory holding cost.","2026-11-28","")])
+
 # ---------------- MUMBAI ----------------
 MU = "mumbai-university-bcom-costing"
 ch(MU, "contract-costing", "Mumbai University B.Com Contract Costing Solved Questions PDF",
@@ -616,3 +629,14 @@ ch(AB, "operations-management-capacity-planning", "Amity BBA Operations Manageme
     "Technology such as self-checkout raises the number of customers served per hour in the same space.",
     "In a case study, write four or five numbered points for each part and use facts from the case."],
    [("1OylVt9vA8SVUT5HYPqoerxWfecbQnERa","POM201 December 2023 – Capacity Planning Case Study (SuperMart Emporium) Solved","Section C, Q10 (a) to (d): role of predictive analytics, handling fluctuating foot traffic and checkout lines, technology used and its purpose, and customer experience, with Indian retail examples and exam tips.","2026-11-26","")])
+
+ch(AB, "operations-management-functions-location-layout", "Amity BBA Operations Management Functions, Location and Plant Layout Solved PDF",
+   "Amity BBA – Operations Management: Functions, Location and Plant Layout Solved (PDF)",
+   "Amity BBA Fundamentals of Production and Operations Management (POM201) December 2023 Section A solved PDF: functions of operations management, store location factors, product vs process layout.",
+   "The Section A questions (6 marks each) from the Amity BBA Fundamentals of Production and Operations Management (POM201) paper of December 2023, solved in simple language with Indian examples: the functions of operations management, factors affecting the location of a Reliance Digital store, and the difference between product layout and process layout.",
+   ["Operations management plans, runs and controls the conversion of materials, labour, machines and money into goods and services.",
+    "Product (line) layout places machines in the order of operations for one standard product made in large quantities.",
+    "Process (functional) layout groups similar machines into departments and suits varied, small-batch or custom work.",
+    "In a product layout, the breakdown of one machine can stop the whole line.",
+    "For a retail store location, relate each factor to that business: footfall, target customers, parking and access, floor space, rent and local approvals."],
+   [("1_yOR_HkQYJgdSXaGyDXMVswlbMNtGxwx","POM201 December 2023 – Section A Q1 to Q3 Solved (Functions, Store Location, Plant Layout)","Q1 functions of operations management, Q2 factors affecting the location of a Reliance Digital store, Q3 difference between product layout and process layout, with Indian examples and exam tips.","2026-11-28","")])
