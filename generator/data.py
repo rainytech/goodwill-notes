@@ -129,7 +129,9 @@ ch(C12, "partnership-fundamentals", "CBSE Class 12 Partnership Fundamentals Solv
     "Interest on a partner's loan is a charge against profit (Profit and Loss Account), not an appropriation.",
     "When the date of drawings is not given, interest on drawings is charged for an average period of 6 months.",
     "When capitals are fixed, interest, salary and share of profit are credited to the partners' Current Accounts."],
-   [("1hhJCdeomXvuhGd7dpi6Sz1c1sErMd6YN","T.S. Grewal Practical Questions 2, 22, 29, 48, 50, 58 and 59","No Partnership Deed disputes, P&L Appropriation Account, interest on capital and past adjustments (including a CBSE 2024 question), solved.","2026-11-27","")])
+   [("18HYtctULju57K50MkNp0mH2IKR8Xc_aU","T.S. Grewal Practical Questions 24, 29, 50 and 59","Interest on capital worked back from closing capitals (Q24, Q29), P&L Appropriation Account with interest on capital and drawings when profit is after a partner's loan interest (Q50), and the adjusting entry for interest on capital credited at 6% instead of 5% (Q59).","2026-11-30",""),
+    ("1IoIrQhB5_l9NhIfKvnBGGheSM6jakV90","Partnership Fundamentals – Important Questions 3, 4 and 5 (Board Exam 2026)","Guarantee of minimum profit with the deficiency borne in an agreed ratio (Q3), adjusting entry for omitted interest on capital and salary with profit wrongly shared equally (Q4), and P&L Appropriation Account with commission, interest on drawings and transfer to General Reserve (Q5).","2026-11-30",""),
+    ("1hhJCdeomXvuhGd7dpi6Sz1c1sErMd6YN","T.S. Grewal Practical Questions 2, 22, 29, 48, 50, 58 and 59","No Partnership Deed disputes, P&L Appropriation Account, interest on capital and past adjustments (including a CBSE 2024 question), solved.","2026-11-27","")])
 
 ch(C12, "dissolution-of-partnership-firm", "CBSE Class 12 Dissolution of Partnership Firm Solved Questions PDF",
    "CBSE Class 12 Accountancy – Dissolution of a Partnership Firm Solved Questions (PDF)",
@@ -140,7 +142,8 @@ ch(C12, "dissolution-of-partnership-firm", "CBSE Class 12 Dissolution of Partner
     "An asset taken over by a partner is debited to that partner's Capital Account.",
     "A partner's loan is paid through the Bank Account, not through the Realisation Account.",
     "Accumulated profits and reserves go to the partners' capital accounts in the old ratio."],
-   [("11JKdKV4u6fEYN58n6klLLdZbOFw-R3Pl","T.S. Grewal – Exercise Questions 24, 26 and 27","Textbook exercises, solved.","2026-09-22",""),
+   [("19f4uwBG9tyrsAo5cx9lVpMBOryuS41cz","T.S. Grewal Practical Questions 33, 34 and 35 – Dissolution","Journal entries, Realisation Account, Partners' Capital (and Current) Accounts and Bank Account: investments taken over by a partner, unrecorded compensation liability, creditors paid early at a discount, bad debts recovered, an unrecorded asset, and a partner bringing in cash to settle a deficit.","2026-11-30",""),
+    ("11JKdKV4u6fEYN58n6klLLdZbOFw-R3Pl","T.S. Grewal – Exercise Questions 24, 26 and 27","Textbook exercises, solved.","2026-09-22",""),
     ("1OwcmFOn2W_ad3y8CS6qxgTHpLOCmmGZ4","T.S. Grewal – Questions 29 to 33","Textbook questions, solved.","2026-09-22","")])
 
 ch(C12, "admission-retirement-death-of-partner", "CBSE Class 12 Admission, Retirement and Death of a Partner Solved Questions PDF",
