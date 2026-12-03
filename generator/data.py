@@ -27,13 +27,13 @@ COURSES = [
        extras=[("1d9fhhDO-BGOzXkK9yBbRF-EPnh5M8IpM","MGU B.Com Examination Timetable – Oct–Nov 2026","The university exam schedule.","2026-10-10","")],
        links=[("https://www.goodwillonlinetuition.com/mgu-bcom-honours-income-tax-salary-illustrations","MGU B.Com Honours Income Tax – Salary Illustrations page")]),
   dict(slug="mgu-bcom-6th-semester", name="MGU B.Com Honours – 6th Semester", short="MGU B.Com 6th Sem",
-       blurb="Cost Accounting for MGU B.Com Honours 6th semester: cost sheets, tenders and quotation prices, solved step by step.",
+       blurb="Cost Accounting and Corporate Accounting for MGU B.Com Honours 6th semester: cost sheets, tenders and quotation prices, job costing and issue of shares, solved step by step.",
        gulf=False, extras=[]),
   dict(slug="mumbai-university-bcom-costing", name="Mumbai University B.Com – Cost Accounting", short="Mumbai B.Com Costing",
        blurb="Contract costing and process costing problems for Mumbai University B.Com, solved step by step.",
        gulf=False, extras=[]),
   dict(slug="amity-bba-financial-management", name="Amity BBA – Financial Management", short="Amity BBA",
-       blurb="Amity BBA Financial Management previous question papers solved: payback, discounted payback, compound value and EOQ.",
+       blurb="Amity BBA Financial Management previous question papers solved: payback, discounted payback, compound value, leverage and EOQ.",
        gulf=False, extras=[]),
 ]
 
@@ -258,6 +258,18 @@ ch(C11, "accounts-from-incomplete-records", "CBSE Class 11 Accounts from Incompl
     "Depreciation and other adjustments are deducted from the profit found by comparing capitals."],
    [("1V6SBvo4HxpIP5bsq36qU5su0WdswnxIp","T.S. Grewal Practical Questions 11 to 19 – Single Entry System","Opening and closing Statement of Affairs, profit with depreciation, provision for doubtful debts, outstanding interest on loan and outstanding rent, bank overdraft as a liability, and Adjusted Statement of Affairs (Mahesh, Swastik, Kuldeep, Abhay, Kavish, Akashdeep, Uma Sankar).","2026-11-28",""),
     ("1TRL8NbTZXXowCqOwyTv3DmIFYGNwyX3v","T.S. Grewal Practical Questions 1 to 10 – Single Entry System","Statement of Affairs, additional capital, drawings and profit as missing figures, goods withdrawn at cost, and Statement of Profit or Loss with depreciation (Arun, Rajiv, Pankaj, Sunil, Krishan, Muneesh, Sarvesh).","2026-11-26","")])
+
+ch(C11, "cash-book", "CBSE Class 11 Cash Book Solved Questions PDF (T.S. Grewal)",
+   "CBSE Class 11 Accountancy – Cash Book Solved Questions (PDF)",
+   "CBSE Class 11 Cash Book solved PDF: T.S. Grewal Special Purpose Books practical questions 1 to 5, simple and double column cash book.",
+   "T.S. Grewal practical questions on the Cash Book (Special Purpose Books), solved in the board format: single column (simple) cash book, posting from the cash book to ledger accounts, and double column cash book with contra entries.",
+   ["The Cash Book records only cash (and bank) transactions; credit purchases and sales are not entered in it.",
+    "The cash column always shows a debit balance or nil, because cash paid cannot be more than cash available.",
+    "A payment by cheque is not entered in a single column cash book, which has no bank column.",
+    "Trade discount is never recorded in the books; sales are entered at the net amount.",
+    "Cash deposited into or withdrawn from the bank is a contra entry, entered on both sides and marked C in the L.F. column.",
+    "Personal expenses of the proprietor paid from business cash are debited to Drawings Account."],
+   [("1pp2-7b4_ZA96Fk77j6aAWClduIXwVh--","T.S. Grewal Practical Questions 1 to 5 – Cash Book","Single column (simple) cash books of Raj, Gurman and Simran, Suresh's cash book with posting to ledger accounts, and a double column cash book with contra entries and discounts left to the Journal Proper.","2026-12-03","")])
 
 # ---------------- KERALA PLUS TWO ----------------
 KL = "kerala-plus-two-accountancy"
@@ -568,6 +580,18 @@ ch(M6, "job-costing-batch-costing-ebq", "MGU B.Com 6th Sem Job Costing and Batch
     "Monthly demand or monthly holding cost must be converted to an annual figure before using the EBQ formula."],
    [("1kjuf4UPe1Cfmi394Me4_hJy1tQvA5wkm","Job Costing and Batch Costing (EBQ) – Illustrations 2, 6, 7, 13, 14 and 15 and Practical Problems 2, 3, 10, 11, 12, 14, 15 and 16","Job cost sheets for Job Nos. 777, 707, 303 and 101 (profit, selling price and profit percentage), and EBQ, interval between runs and minimum inventory holding cost.","2026-11-28","")])
 
+ch(M6, "corporate-accounting-issue-of-shares", "MGU B.Com 6th Sem Corporate Accounting Issue of Shares Solved PDF (Dr. Jayan)",
+   "MGU B.Com Honours 6th Semester – Corporate Accounting: Issue of Shares Solved Illustrations (PDF)",
+   "Issue of shares solved PDF for MGU B.Com Honours 6th semester Corporate Accounting: issue at par and at a premium, under and over-subscription, Dr. Jayan.",
+   "Dr. Jayan textbook illustrations on the issue of shares for MGU B.Com Honours 6th semester Corporate Accounting, solved with journal entries: issue at par, issue at a premium with share issue expenses and the Balance Sheet, under-subscription, and over-subscription with excess applications rejected.",
+   ["Each call is first debited to its call account and credited to Share Capital, then the money received is debited to Bank.",
+    "Premium on issue is credited to Securities Premium Reserve Account, not to Share Capital.",
+    "Share issue expenses may be written off against Securities Premium Reserve.",
+    "Under-subscription: entries are passed only for the number of shares actually applied for.",
+    "Over-subscription with rejection: the money on rejected applications is refunded through the Bank Account.",
+    "In the Balance Sheet, Share Capital and Securities Premium Reserve appear under Shareholders' Funds."],
+   [("18-X1h_2KGQnjYClioHtICBDfyDe4QRa_","Issue of Shares – Dr. Jayan Illustrations 1 to 4 (Pages 34 to 40)","Asian Paints Ltd. (issue at par), Spencer Paints Ltd. (issue at a premium, share issue expenses, Bank Account and Balance Sheet), Crompton Greaves Ltd. (under-subscription) and Modern Company (over-subscription, excess applications refunded).","2026-12-03","")])
+
 # ---------------- MUMBAI ----------------
 MU = "mumbai-university-bcom-costing"
 ch(MU, "contract-costing", "Mumbai University B.Com Contract Costing Solved Questions PDF",
@@ -645,3 +669,14 @@ ch(AB, "operations-management-functions-location-layout", "Amity BBA Operations 
     "In a product layout, the breakdown of one machine can stop the whole line.",
     "For a retail store location, relate each factor to that business: footfall, target customers, parking and access, floor space, rent and local approvals."],
    [("1_yOR_HkQYJgdSXaGyDXMVswlbMNtGxwx","POM201 December 2023 – Section A Q1 to Q3 Solved (Functions, Store Location, Plant Layout)","Q1 functions of operations management, Q2 factors affecting the location of a Reliance Digital store, Q3 difference between product layout and process layout, with Indian examples and exam tips.","2026-11-28","")])
+
+ch(AB, "leverage", "Amity BBA Financial Management Leverage Solved PDF – Operating, Financial and Combined Leverage",
+   "Amity BBA – Financial Management: Leverage Solved Illustrations (PDF)",
+   "Amity BBA Fundamentals of Financial Management (FIBA201) leverage solved PDF: operating, financial and combined leverage with interpretation.",
+   "Solved illustrations on leverage for Amity BBA Fundamentals of Financial Management (FIBA201): EBIT and EBT from sales, operating leverage, financial leverage, combined (composite) leverage, what each figure means, and comparing the risk of two companies.",
+   ["Operating leverage = Contribution ÷ EBIT.",
+    "Financial leverage = EBIT ÷ EBT, where EBT = EBIT − Interest.",
+    "Combined leverage = Operating leverage × Financial leverage = Contribution ÷ EBT.",
+    "Higher fixed operating costs give higher operating leverage and higher business risk.",
+    "Higher interest charges give higher financial leverage and higher financial risk."],
+   [("1Han0yaW-bBcWMPmiai4jyX-WMnT8Gcxl","Leverage – Illustrations 1 to 5 (Operating, Financial and Combined Leverage)","Composite leverage from sales, variable and fixed costs and a 10% / 12% loan, DOL, DFL and DCL of Zenith Ltd. and Alpha Ltd. with interpretation, and the relative risk of P Ltd. and Q Ltd.","2026-12-03","")])
