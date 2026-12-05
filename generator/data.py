@@ -579,7 +579,8 @@ ch(M6, "job-costing-batch-costing-ebq", "MGU B.Com 6th Sem Job Costing and Batch
     "EBQ = square root of (2 × Annual demand × Set-up cost per batch ÷ Carrying cost per unit per year).",
     "When interest is given, carrying cost per unit = Cost of manufacture per unit × Rate of interest; add storage cost per unit if given.",
     "Monthly demand or monthly holding cost must be converted to an annual figure before using the EBQ formula."],
-   [("1kjuf4UPe1Cfmi394Me4_hJy1tQvA5wkm","Job Costing and Batch Costing (EBQ) – Illustrations 2, 6, 7, 13, 14 and 15 and Practical Problems 2, 3, 10, 11, 12, 14, 15 and 16","Job cost sheets for Job Nos. 777, 707, 303 and 101 (profit, selling price and profit percentage), and EBQ, interval between runs and minimum inventory holding cost.","2026-11-28","")])
+   [("1YHKChaITYeROsfMOPtVX1dGSt6kDgp_U","Batch Costing (EBQ) – Illustrations 17, 18, 19 and 22 (Pages 119 to 124)","EBQ with carrying cost from the rate of interest, optimum run size and interval between two runs (monthly holding cost made annual), Sulthan Ltd. EBQ, and the cost sheet of Batch No. JN 007 with selling price per unit (25% gross profit, administration overheads at 10% of selling price).","2026-12-05",""),
+    ("1kjuf4UPe1Cfmi394Me4_hJy1tQvA5wkm","Job Costing and Batch Costing (EBQ) – Illustrations 2, 6, 7, 13, 14 and 15 and Practical Problems 2, 3, 10, 11, 12, 14, 15 and 16","Job cost sheets for Job Nos. 777, 707, 303 and 101 (profit, selling price and profit percentage), and EBQ, interval between runs and minimum inventory holding cost.","2026-11-28","")])
 
 ch(M6, "corporate-accounting-issue-of-shares", "MGU B.Com 6th Sem Corporate Accounting Issue of Shares Solved PDF (Dr. Jayan)",
    "MGU B.Com Honours 6th Semester – Corporate Accounting: Issue of Shares Solved Illustrations (PDF)",
@@ -681,4 +682,5 @@ ch(AB, "leverage", "Amity BBA Financial Management Leverage Solved PDF – Opera
     "Combined leverage = Operating leverage × Financial leverage = Contribution ÷ EBT.",
     "Higher fixed operating costs give higher operating leverage and higher business risk.",
     "Higher interest charges give higher financial leverage and higher financial risk."],
-   [("1Han0yaW-bBcWMPmiai4jyX-WMnT8Gcxl","Leverage – Illustrations 1 to 5 (Operating, Financial and Combined Leverage)","Composite leverage from sales, variable and fixed costs and a 10% / 12% loan, DOL, DFL and DCL of Zenith Ltd. and Alpha Ltd. with interpretation, and the relative risk of P Ltd. and Q Ltd.","2026-12-03","")])
+   [("18dE2-_yzk6MYsp98ocdahuPRj9Wm49vt","Leverage – Practice Illustrations 1 to 5 (Composite, Operating and Financial Leverage)","Composite leverage from sales, variable and fixed costs and a 10% / 8% loan, DOL, DFL and DCL of Orion Ltd. and Meridian Ltd. with interpretation, and the relative risk of R Ltd. and S Ltd.","2026-12-05",""),
+    ("1Han0yaW-bBcWMPmiai4jyX-WMnT8Gcxl","Leverage – Illustrations 1 to 5 (Operating, Financial and Combined Leverage)","Composite leverage from sales, variable and fixed costs and a 10% / 12% loan, DOL, DFL and DCL of Zenith Ltd. and Alpha Ltd. with interpretation, and the relative risk of P Ltd. and Q Ltd.","2026-12-03","")])
