@@ -97,7 +97,10 @@ ch(C12, "accounting-for-share-capital", "CBSE Class 12 Accounting for Share Capi
     "Discount on reissue cannot exceed the forfeited amount on those shares.",
     "After reissue, the balance of Share Forfeiture on the reissued shares is transferred to Capital Reserve.",
     "In pro rata allotment, excess application money is adjusted first towards allotment, then towards calls."],
-   [("1FBJwaRW_oygTBKvNYUrq8Q37zJpWIB2w","T.S. Grewal Questions 69 to 71","Textbook questions, solved.","2026-10-19",""),
+   [("17rTdcQRO77mYAyTdUVyanoRIfj7jTlG1","Important Question 26 – Elizabeth Ltd. (Pro Rata Allotment, Forfeiture and Reissue)","Shares issued at a 10% premium, applications partly rejected and pro rata allotment with excess adjusted on allotment, forfeiture of 60 shares with Securities Premium reversed, and reissue at ₹ 120 with the forfeited amount transferred to Capital Reserve.","2026-12-06",""),
+    ("13iN9zslFIug0jpaGt7nfhPO499WZ7srE","Important Question 25 – Isabella Limited (Pro Rata Allotment in Two Categories)","Applications rejected and pro rata allotment in two categories, excess application money adjusted on allotment and the balance taken as Calls-in-Advance, with journal entries.","2026-12-06",""),
+    ("1bzuClOntQxYA39MWw3FfHRkW_7XYmWSO","Important Question 25 – Paul Ltd. (Forfeiture and Reissue)","Shares payable in four instalments, Calls-in-Arrears, forfeiture of shares on which less than ₹ 75 was received, reissue at ₹ 95 and transfer to Capital Reserve.","2026-12-06",""),
+    ("1FBJwaRW_oygTBKvNYUrq8Q37zJpWIB2w","T.S. Grewal Questions 69 to 71","Textbook questions, solved.","2026-10-19",""),
     ("1UtWn6KiciJbQtNYoY6YZo5a07wzU6Egw","T.S. Grewal Questions 57 to 59","Textbook questions, solved.","2026-10-16",""),
     ("1jxyh2jN7m9jjqWw07-QZlntzOXAQs0R_","T.S. Grewal Questions 50 to 54","Textbook questions, solved.","2026-10-14",""),
     ("1E9t3Ja6iNv8ccjggdLWI4p42dhh6Wd3S","T.S. Grewal Questions 32 and 33","Textbook questions, solved.","2026-10-12",""),
@@ -142,7 +145,8 @@ ch(C12, "dissolution-of-partnership-firm", "CBSE Class 12 Dissolution of Partner
     "An asset taken over by a partner is debited to that partner's Capital Account.",
     "A partner's loan is paid through the Bank Account, not through the Realisation Account.",
     "Accumulated profits and reserves go to the partners' capital accounts in the old ratio."],
-   [("1raU2hHEtEscItN5dQN84pUvBB_GGgfsH","T.S. Grewal Practical Questions 39 and 40 – Dissolution","Memorandum Balance Sheet to find the book value of assets, Realisation Account, Partners' Capital Accounts and Bank Account: a partner who owes money to the firm bringing in cash to cover the loss, and partners' loans repaid before final settlement with a gain on realisation.","2026-12-04",""),
+   [("11pRnEJtQGib53BEjT_qLEjEsEspCGj9f","T.S. Grewal Practical Questions 41, 43 and 44 – Dissolution","Memorandum Capital Accounts and Balance Sheet to find the book value of assets (Q41), an unrecorded asset and a contingent liability on bills discounted paid by the firm (Q43), and a partner's loan to the firm with a loan owed by a partner (Q44): Realisation Account, Partners' Capital Accounts and Cash Account.","2026-12-07",""),
+    ("1raU2hHEtEscItN5dQN84pUvBB_GGgfsH","T.S. Grewal Practical Questions 39 and 40 – Dissolution","Memorandum Balance Sheet to find the book value of assets, Realisation Account, Partners' Capital Accounts and Bank Account: a partner who owes money to the firm bringing in cash to cover the loss, and partners' loans repaid before final settlement with a gain on realisation.","2026-12-04",""),
     ("19fopXHSLkuQzYAKtUOqMXYvXn-GR8SW2","T.S. Grewal Practical Questions 36, 37 and 38 – Dissolution","Journal entries, Realisation Account, Partners' Capital Accounts and Bank Account: partner's loan settled by taking stock at a discount, goodwill taken by a partner, unrecorded asset given to settle an unrecorded liability, capital accounts with a loss on realisation and a partner bringing in cash, and final payments found through a Memorandum Balance Sheet.","2026-12-02",""),
     ("19f4uwBG9tyrsAo5cx9lVpMBOryuS41cz","T.S. Grewal Practical Questions 33, 34 and 35 – Dissolution","Journal entries, Realisation Account, Partners' Capital (and Current) Accounts and Bank Account: investments taken over by a partner, unrecorded compensation liability, creditors paid early at a discount, bad debts recovered, an unrecorded asset, and a partner bringing in cash to settle a deficit.","2026-11-30",""),
     ("11JKdKV4u6fEYN58n6klLLdZbOFw-R3Pl","T.S. Grewal – Exercise Questions 24, 26 and 27","Textbook exercises, solved.","2026-09-22",""),
@@ -157,7 +161,9 @@ ch(C12, "admission-retirement-death-of-partner", "CBSE Class 12 Admission, Retir
     "Revaluation profit or loss is shared by the old partners in the old ratio.",
     "The retiring partner's share of goodwill is debited to the gaining partners in the gaining ratio.",
     "The amount due to a retiring partner can be transferred to his Loan Account."],
-   [("17kxNL-QRL05D_51CBXNUZ6JDrrHOKQy-","Retirement of a Partner – T.S. Grewal Q50 to Q55","Six textbook questions, solved.","2026-10-15",""),
+   [("1H8R-OG6tWMfDcI-zTPPUEqGX1jvA3BhY","Admission of a Partner – T.S. Grewal Questions 10, 38, 39, 51 and 55","New profit-sharing ratio in six cases (Q10), hidden goodwill (Q38, and Q39 with fixed capitals), journal entries on admission with premium for goodwill and revaluation (Q51, CBSE 2023), and treatment of Investment Fluctuation Reserve in three cases (Q55).","2026-12-08",""),
+    ("1lluS1zB3jlURYrJLhgn81cd1DLa_z6q7","Admission of a Partner – T.S. Grewal Questions 2, 3 and 5 (New Profit-Sharing Ratio)","New profit-sharing ratio when the new partner's share is given (Q2), taken in stated fractions from the old partners (Q3), and acquired equally from them (Q5, Delhi 2016 C).","2026-12-08",""),
+    ("17kxNL-QRL05D_51CBXNUZ6JDrrHOKQy-","Retirement of a Partner – T.S. Grewal Q50 to Q55","Six textbook questions, solved.","2026-10-15",""),
     ("1eqDMabo7d2nnI4ZZJ5St1woZv2jXanQk","Admission of a Partner – MCQs","Multiple choice questions with answers.","2026-09-20",""),
     ("1FA0d_KeaHJxezDpXf1-HXun0OGKbHEn3","CBSE 2024 Board Question – Retirement","The board question, solved.","2026-07-27",""),
     ("1jD_tgfncpTfdRPyN_BY741MgKEbhSJ4i","CBSE Q8 and Q10 – Loan to Retiring Partner","Retiring partner's Loan Account, solved.","2026-07-19","")])
@@ -270,7 +276,8 @@ ch(C11, "cash-book", "CBSE Class 11 Cash Book Solved Questions PDF (T.S. Grewal)
     "Trade discount is never recorded in the books; sales are entered at the net amount.",
     "Cash deposited into or withdrawn from the bank is a contra entry, entered on both sides and marked C in the L.F. column.",
     "Personal expenses of the proprietor paid from business cash are debited to Drawings Account."],
-   [("1pp2-7b4_ZA96Fk77j6aAWClduIXwVh--","T.S. Grewal Practical Questions 1 to 5 – Cash Book","Single column (simple) cash books of Raj, Gurman and Simran, Suresh's cash book with posting to ledger accounts, and a double column cash book with contra entries and discounts left to the Journal Proper.","2026-12-03","")])
+   [("1-80WbNDe0jIpLwP3MSr3FBbvBN-B93Mf","T.S. Grewal Practical Questions 5 to 8 – Double Column Cash Book","Double (two) column cash books with contra entries, a personal asset sold and banked as capital, a post-dated cheque discounted, cheques in hand, a debtor who became bankrupt, and discounts left to the Journal Proper.","2026-12-08",""),
+    ("1pp2-7b4_ZA96Fk77j6aAWClduIXwVh--","T.S. Grewal Practical Questions 1 to 5 – Cash Book","Single column (simple) cash books of Raj, Gurman and Simran, Suresh's cash book with posting to ledger accounts, and a double column cash book with contra entries and discounts left to the Journal Proper.","2026-12-03","")])
 
 # ---------------- KERALA PLUS TWO ----------------
 KL = "kerala-plus-two-accountancy"
@@ -595,6 +602,18 @@ ch(M6, "corporate-accounting-issue-of-shares", "MGU B.Com 6th Sem Corporate Acco
    [("1te8aA1UtbP4PSbB3erxsKmiJnMhm2lUX","Issue of Shares – Dr. Jayan Illustrations 5 and 6 (Pages 41 to 45)","Arathi Ltd. (over-subscription, pro-rata allotment with excess application money adjusted against allotment, final call not made) and Cee Cee Ltd. (partial rejection and pro-rata allotment, calls in arrear, Balance Sheet and Notes to Accounts).","2026-12-04",""),
     ("18-X1h_2KGQnjYClioHtICBDfyDe4QRa_","Issue of Shares – Dr. Jayan Illustrations 1 to 4 (Pages 34 to 40)","Asian Paints Ltd. (issue at par), Spencer Paints Ltd. (issue at a premium, share issue expenses, Bank Account and Balance Sheet), Crompton Greaves Ltd. (under-subscription) and Modern Company (over-subscription, excess applications refunded).","2026-12-03","")])
 
+ch(M6, "contract-costing", "MGU B.Com 6th Sem Contract Costing Solved PDF (Dr. Jayan)",
+   "MGU B.Com Honours 6th Semester – Contract Costing Solved Illustrations (PDF)",
+   "Contract costing solved PDF for MGU B.Com Honours 6th semester Cost Accounting: Contract Account, notional profit, profit on incomplete contracts and Balance Sheet, Dr. Jayan.",
+   "Dr. Jayan illustrations on contract costing for MGU B.Com Honours 6th semester Cost Accounting, solved: the Contract Account with plant depreciation, materials at site and work uncertified, notional profit, the profit transferred to Profit and Loss Account on an incomplete contract, and the Balance Sheet extract.",
+   ["Notional profit = Work certified + Work not certified − Cost of work to date.",
+    "Work certified can be found from cash received: if cash is 80% of work certified, Work certified = Cash received × 100 ÷ 80.",
+    "Below one-fourth completion, no profit is taken to the Profit and Loss Account.",
+    "From one-fourth to less than one-half completion: one-third of notional profit × Cash received ÷ Work certified.",
+    "From one-half completion: two-thirds of notional profit × Cash received ÷ Work certified.",
+    "Abnormal losses such as plant or materials lost are credited to the Contract Account and debited to the Profit and Loss Account."],
+   [("1__m3pXQjhENviVSdBci3jHXBJuGV7yA8","Contract Costing – Dr. Jayan Illustrations 3 and 4","Contract No. 503 Account with plant depreciation, outstanding wages and one-third of notional profit transferred (Illustration 3, page 145), and a Contract Account with plant and materials lost, plant returned to stores, two-thirds of notional profit transferred and the Balance Sheet extract (Illustration 4).","2026-12-08","")])
+
 # ---------------- MUMBAI ----------------
 MU = "mumbai-university-bcom-costing"
 ch(MU, "contract-costing", "Mumbai University B.Com Contract Costing Solved Questions PDF",
@@ -682,5 +701,6 @@ ch(AB, "leverage", "Amity BBA Financial Management Leverage Solved PDF – Opera
     "Combined leverage = Operating leverage × Financial leverage = Contribution ÷ EBT.",
     "Higher fixed operating costs give higher operating leverage and higher business risk.",
     "Higher interest charges give higher financial leverage and higher financial risk."],
-   [("18dE2-_yzk6MYsp98ocdahuPRj9Wm49vt","Leverage – Practice Illustrations 1 to 5 (Composite, Operating and Financial Leverage)","Composite leverage from sales, variable and fixed costs and a 10% / 8% loan, DOL, DFL and DCL of Orion Ltd. and Meridian Ltd. with interpretation, and the relative risk of R Ltd. and S Ltd.","2026-12-05",""),
+   [("1TBOul76P5AMb-vqxzoscskMtLa30dxyQ","Leverage – Amity August 2023 Exam Question 7 and Practice 1 to 3","FIBA201 Supplementary Examination (August 2023) Section B Question 7: operating, financial and combined leverage of two firms from output, price, variable and fixed costs and interest, with three similar practice questions.","2026-12-08",""),
+    ("18dE2-_yzk6MYsp98ocdahuPRj9Wm49vt","Leverage – Practice Illustrations 1 to 5 (Composite, Operating and Financial Leverage)","Composite leverage from sales, variable and fixed costs and a 10% / 8% loan, DOL, DFL and DCL of Orion Ltd. and Meridian Ltd. with interpretation, and the relative risk of R Ltd. and S Ltd.","2026-12-05",""),
     ("1Han0yaW-bBcWMPmiai4jyX-WMnT8Gcxl","Leverage – Illustrations 1 to 5 (Operating, Financial and Combined Leverage)","Composite leverage from sales, variable and fixed costs and a 10% / 12% loan, DOL, DFL and DCL of Zenith Ltd. and Alpha Ltd. with interpretation, and the relative risk of P Ltd. and Q Ltd.","2026-12-03","")])
