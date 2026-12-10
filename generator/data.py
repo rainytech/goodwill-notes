@@ -161,7 +161,8 @@ ch(C12, "admission-retirement-death-of-partner", "CBSE Class 12 Admission, Retir
     "Revaluation profit or loss is shared by the old partners in the old ratio.",
     "The retiring partner's share of goodwill is debited to the gaining partners in the gaining ratio.",
     "The amount due to a retiring partner can be transferred to his Loan Account."],
-   [("1H8R-OG6tWMfDcI-zTPPUEqGX1jvA3BhY","Admission of a Partner – T.S. Grewal Questions 10, 38, 39, 51 and 55","New profit-sharing ratio in six cases (Q10), hidden goodwill (Q38, and Q39 with fixed capitals), journal entries on admission with premium for goodwill and revaluation (Q51, CBSE 2023), and treatment of Investment Fluctuation Reserve in three cases (Q55).","2026-12-08",""),
+   [("1l3Cvhv1S324eYkJvTCTuQI04cF5IADdZ","Admission of a Partner – T.S. Grewal Question 9 (New and Sacrificing Ratio)","New profit-sharing ratio and sacrificing ratio when the new partner gets stated fractions from each old partner's share.","2026-12-10",""),
+    ("1H8R-OG6tWMfDcI-zTPPUEqGX1jvA3BhY","Admission of a Partner – T.S. Grewal Questions 10, 38, 39, 51 and 55","New profit-sharing ratio in six cases (Q10), hidden goodwill (Q38, and Q39 with fixed capitals), journal entries on admission with premium for goodwill and revaluation (Q51, CBSE 2023), and treatment of Investment Fluctuation Reserve in three cases (Q55).","2026-12-08",""),
     ("1lluS1zB3jlURYrJLhgn81cd1DLa_z6q7","Admission of a Partner – T.S. Grewal Questions 2, 3 and 5 (New Profit-Sharing Ratio)","New profit-sharing ratio when the new partner's share is given (Q2), taken in stated fractions from the old partners (Q3), and acquired equally from them (Q5, Delhi 2016 C).","2026-12-08",""),
     ("17kxNL-QRL05D_51CBXNUZ6JDrrHOKQy-","Retirement of a Partner – T.S. Grewal Q50 to Q55","Six textbook questions, solved.","2026-10-15",""),
     ("1eqDMabo7d2nnI4ZZJ5St1woZv2jXanQk","Admission of a Partner – MCQs","Multiple choice questions with answers.","2026-09-20",""),
@@ -276,7 +277,8 @@ ch(C11, "cash-book", "CBSE Class 11 Cash Book Solved Questions PDF (T.S. Grewal)
     "Trade discount is never recorded in the books; sales are entered at the net amount.",
     "Cash deposited into or withdrawn from the bank is a contra entry, entered on both sides and marked C in the L.F. column.",
     "Personal expenses of the proprietor paid from business cash are debited to Drawings Account."],
-   [("1-80WbNDe0jIpLwP3MSr3FBbvBN-B93Mf","T.S. Grewal Practical Questions 5 to 8 – Double Column Cash Book","Double (two) column cash books with contra entries, a personal asset sold and banked as capital, a post-dated cheque discounted, cheques in hand, a debtor who became bankrupt, and discounts left to the Journal Proper.","2026-12-08",""),
+   [("1wr0a-SKCB6htC4HrUEQhF0he428DZcHW","T.S. Grewal Practical Questions 9 to 14 – Two-Column and Petty Cash Book","Two-column cash books of Reema, Premium Stores and Gurman with contra entries, cheques in hand, a dishonoured cheque, bank overdraft and a payment debited to Drawings (Q9–Q11); analytical and columnar petty cash books on the imprest system, with the Journal entry for petty expenses (Q12–Q14).","2026-12-10",""),
+    ("1-80WbNDe0jIpLwP3MSr3FBbvBN-B93Mf","T.S. Grewal Practical Questions 5 to 8 – Double Column Cash Book","Double (two) column cash books with contra entries, a personal asset sold and banked as capital, a post-dated cheque discounted, cheques in hand, a debtor who became bankrupt, and discounts left to the Journal Proper.","2026-12-08",""),
     ("1pp2-7b4_ZA96Fk77j6aAWClduIXwVh--","T.S. Grewal Practical Questions 1 to 5 – Cash Book","Single column (simple) cash books of Raj, Gurman and Simran, Suresh's cash book with posting to ledger accounts, and a double column cash book with contra entries and discounts left to the Journal Proper.","2026-12-03","")])
 
 # ---------------- KERALA PLUS TWO ----------------
@@ -647,14 +649,15 @@ ch(MU, "process-costing", "Mumbai University B.Com Process Costing Solved Questi
 AB = "amity-bba-financial-management"
 ch(AB, "previous-question-papers-solved", "Amity BBA Financial Management Previous Question Papers Solved PDF",
    "Amity BBA – Financial Management Previous Question Papers Solved (PDF)",
-   "Amity BBA Financial Management previous question papers solved PDF: payback, discounted payback, compound value and EOQ, 2021–2025.",
-   "Solved Amity BBA Financial Management questions from the December 2022 to 2025 papers: payback period, discounted payback period, compound value and Economic Order Quantity.",
+   "Amity BBA Financial Management previous question papers solved PDF: payback, discounted payback, NPV, compound value and EOQ, 2021–2025.",
+   "Solved Amity BBA Financial Management questions from the December 2022 to 2025 papers: payback period, discounted payback period, net present value, compound value and Economic Order Quantity.",
    ["Payback period is the time taken to recover the initial investment from cash inflows.",
     "For the part year: unrecovered amount ÷ cash inflow of the next year.",
     "Discounted payback uses the present value of each year's cash inflow.",
     "Compound value = Principal × (1 + r) raised to the power n.",
     "EOQ = square root of (2 × Annual demand × Ordering cost ÷ Carrying cost per unit)."],
-   [("1V6AJ7bjSE5FazCLb5d07Yxz6Yi5epSWi","Economic Order Quantity (EOQ) – Previous Year Questions 2021–2025","Solved step by step.","2026-11-16",""),
+   [("195_gIGzZ0qH7j6w6anw6_sIByH2xewpA","Net Present Value (NPV) – August 2023 Supplementary, Section C Q10","Choosing between two projects by NPV at a 10% cut-off rate (FIBA201), solved, with three similar practice questions solved.","2026-12-10",""),
+    ("1V6AJ7bjSE5FazCLb5d07Yxz6Yi5epSWi","Economic Order Quantity (EOQ) – Previous Year Questions 2021–2025","Solved step by step.","2026-11-16",""),
     ("1uEURCxQNNXTCxtTxdfemzxqXFVxkEY8_","Compound Value – December 2023, 2024 and 2025","Solved questions.","2026-11-11",""),
     ("1Awp5nma0EM9TEQeey-3YqbTygOUdR-jR","Discounted Payback Period – December 2024 and 2022, Q7 and Q8","Solved questions.","2026-10-31",""),
     ("1ieHPwlCMO_-fCSRwgeakYeXpJWXP-Jh6","Payback Period – December 2023 and 2024, Q7 and Q8","Solved questions.","2026-10-29","")])
