@@ -616,7 +616,8 @@ ch(M6, "contract-costing", "MGU B.Com 6th Sem Contract Costing Solved PDF (Dr. J
     "From one-fourth to less than one-half completion: one-third of notional profit × Cash received ÷ Work certified.",
     "From one-half completion: two-thirds of notional profit × Cash received ÷ Work certified.",
     "Abnormal losses such as plant or materials lost are credited to the Contract Account and debited to the Profit and Loss Account."],
-   [("1__m3pXQjhENviVSdBci3jHXBJuGV7yA8","Contract Costing – Dr. Jayan Illustrations 3 and 4","Contract No. 503 Account with plant depreciation, outstanding wages and one-third of notional profit transferred (Illustration 3, page 145), and a Contract Account with plant and materials lost, plant returned to stores, two-thirds of notional profit transferred and the Balance Sheet extract (Illustration 4).","2026-12-08","")])
+   [("1flJtUkIlrY3FvLoKFn18nLdEs3P1D_OH","Contract Costing – Dr. Jayan Short Problems 1 to 6 and Practical Problem 1","Profit to be credited to Profit and Loss Account under the one-third and two-thirds rules, nil profit below one-fourth completion, a completed contract, and Contract Accounts with plant depreciation, materials at site and work uncertified (pages 166–169), solved.","2026-12-12",""),
+    ("1__m3pXQjhENviVSdBci3jHXBJuGV7yA8","Contract Costing – Dr. Jayan Illustrations 3 and 4","Contract No. 503 Account with plant depreciation, outstanding wages and one-third of notional profit transferred (Illustration 3, page 145), and a Contract Account with plant and materials lost, plant returned to stores, two-thirds of notional profit transferred and the Balance Sheet extract (Illustration 4).","2026-12-08","")])
 
 # ---------------- MUMBAI ----------------
 MU = "mumbai-university-bcom-costing"
