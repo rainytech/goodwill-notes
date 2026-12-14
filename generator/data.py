@@ -136,6 +136,18 @@ ch(C12, "partnership-fundamentals", "CBSE Class 12 Partnership Fundamentals Solv
     ("1IoIrQhB5_l9NhIfKvnBGGheSM6jakV90","Partnership Fundamentals – Important Questions 3, 4 and 5 (Board Exam 2026)","Guarantee of minimum profit with the deficiency borne in an agreed ratio (Q3), adjusting entry for omitted interest on capital and salary with profit wrongly shared equally (Q4), and P&L Appropriation Account with commission, interest on drawings and transfer to General Reserve (Q5).","2026-11-30",""),
     ("1hhJCdeomXvuhGd7dpi6Sz1c1sErMd6YN","T.S. Grewal Practical Questions 2, 22, 29, 48, 50, 58 and 59","No Partnership Deed disputes, P&L Appropriation Account, interest on capital and past adjustments (including a CBSE 2024 question), solved.","2026-11-27","")])
 
+ch(C12, "change-in-profit-sharing-ratio", "CBSE Class 12 Change in Profit-Sharing Ratio Solved Questions PDF (T.S. Grewal)",
+   "CBSE Class 12 Accountancy – Change in Profit-Sharing Ratio Among the Existing Partners (PDF)",
+   "Change in profit-sharing ratio solved PDF for CBSE Class 12: T.S. Grewal 2026–27 questions on gain or sacrifice, new and old ratios and goodwill adjustment entries.",
+   "T.S. Grewal 2026–27 practical questions on the change in profit-sharing ratio among the existing partners, solved step by step: each partner's gain or sacrifice, new, sacrificing and gaining ratios, finding the old ratio from the new one, and the Journal entry to adjust goodwill between the gaining and sacrificing partners.",
+   ["Gain or sacrifice = New share − Old share: a positive answer is a gain, a negative answer is a sacrifice.",
+    "The gaining partner compensates the sacrificing partner: debit the gaining partner's Capital Account and credit the sacrificing partner's with their share of goodwill.",
+    "A partner whose share does not change neither pays nor receives anything for goodwill.",
+    "When goodwill is valued at years' purchase of average profit, a loss year is deducted from the total profit before averaging.",
+    "Reserves and accumulated profits or losses in the books are shared by the partners in the old ratio."],
+   [("1RZaQq59dzJ-pqPUt3Pl5Tdlq728uPKL8","T.S. Grewal Practical Questions 5, 6, 7 and 8 – Change in Profit-Sharing Ratio","Old profit-sharing ratio found from the new ratio and the share gained (Q5), and Journal entries adjusting goodwill between gaining and sacrificing partners (Q6, Q7), with goodwill valued at two years' purchase of five years' average profit including a loss year (Q8).","2026-12-14",""),
+    ("1M1U10977nCEgU4moXC8jzofRWLe2pDPH","T.S. Grewal Practical Questions 1 to 4 – Gain or Sacrifice, New, Sacrificing and Gaining Ratio","Each partner's gain or sacrifice on a change in ratio (Q1–Q3), and new profit-sharing, sacrificing and gaining ratios in four cases (Q4).","2026-12-14","")])
+
 ch(C12, "dissolution-of-partnership-firm", "CBSE Class 12 Dissolution of Partnership Firm Solved Questions PDF",
    "CBSE Class 12 Accountancy – Dissolution of a Partnership Firm Solved Questions (PDF)",
    "Dissolution of a Partnership Firm solved questions PDF for CBSE Class 12: T.S. Grewal textbook exercises with Realisation Account and capital accounts.",
@@ -616,7 +628,8 @@ ch(M6, "contract-costing", "MGU B.Com 6th Sem Contract Costing Solved PDF (Dr. J
     "From one-fourth to less than one-half completion: one-third of notional profit × Cash received ÷ Work certified.",
     "From one-half completion: two-thirds of notional profit × Cash received ÷ Work certified.",
     "Abnormal losses such as plant or materials lost are credited to the Contract Account and debited to the Profit and Loss Account."],
-   [("1flJtUkIlrY3FvLoKFn18nLdEs3P1D_OH","Contract Costing – Dr. Jayan Short Problems 1 to 6 and Practical Problem 1","Profit to be credited to Profit and Loss Account under the one-third and two-thirds rules, nil profit below one-fourth completion, a completed contract, and Contract Accounts with plant depreciation, materials at site and work uncertified (pages 166–169), solved.","2026-12-12",""),
+   [("11B404ru-3a7IRiNIPLdDCBlfVeTMbXYI","Completed Contract – Dr. Jayan Illustration 1 (Page 143) and Problem 4 (Page 167)","Contract Account and Contractee's Account for a contract completed within the accounting period, with indirect expenses on direct wages, plant depreciation and the whole profit taken to Profit and Loss Account, plus a similar practice question for each, solved.","2026-12-14",""),
+    ("1flJtUkIlrY3FvLoKFn18nLdEs3P1D_OH","Contract Costing – Dr. Jayan Short Problems 1 to 6 and Practical Problem 1","Profit to be credited to Profit and Loss Account under the one-third and two-thirds rules, nil profit below one-fourth completion, a completed contract, and Contract Accounts with plant depreciation, materials at site and work uncertified (pages 166–169), solved.","2026-12-12",""),
     ("1__m3pXQjhENviVSdBci3jHXBJuGV7yA8","Contract Costing – Dr. Jayan Illustrations 3 and 4","Contract No. 503 Account with plant depreciation, outstanding wages and one-third of notional profit transferred (Illustration 3, page 145), and a Contract Account with plant and materials lost, plant returned to stores, two-thirds of notional profit transferred and the Balance Sheet extract (Illustration 4).","2026-12-08","")])
 
 # ---------------- MUMBAI ----------------
