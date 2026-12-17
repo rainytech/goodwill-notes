@@ -296,6 +296,18 @@ ch(C11, "cash-book", "CBSE Class 11 Cash Book Solved Questions PDF (T.S. Grewal)
     ("1-80WbNDe0jIpLwP3MSr3FBbvBN-B93Mf","T.S. Grewal Practical Questions 5 to 8 – Double Column Cash Book","Double (two) column cash books with contra entries, a personal asset sold and banked as capital, a post-dated cheque discounted, cheques in hand, a debtor who became bankrupt, and discounts left to the Journal Proper.","2026-12-08",""),
     ("1pp2-7b4_ZA96Fk77j6aAWClduIXwVh--","T.S. Grewal Practical Questions 1 to 5 – Cash Book","Single column (simple) cash books of Raj, Gurman and Simran, Suresh's cash book with posting to ledger accounts, and a double column cash book with contra entries and discounts left to the Journal Proper.","2026-12-03","")])
 
+ch(C11, "gst-purchases-book", "CBSE Class 11 GST Purchases Book Solved Questions PDF (T.S. Grewal)",
+   "CBSE Class 11 Accountancy – Purchases Book with GST Solved Questions (PDF)",
+   "CBSE Class 11 Purchases Book with GST solved PDF: T.S. Grewal practical question 7, Input CGST, SGST and IGST columns, trade discount and ledger posting.",
+   "T.S. Grewal practical question on the Purchases Book with GST, solved step by step: a short introduction to GST, how CGST, SGST and IGST are decided, trade discount, the columnar Purchases Book and posting into the Ledger.",
+   ["Purchases Book records only credit purchases of goods dealt in; cash purchases go to the Cash Book.",
+    "Deduct trade discount first, then calculate GST on the net amount.",
+    "Purchase within the same State: CGST and SGST are charged. Purchase from another State: only IGST is charged.",
+    "Input GST that can be set off is not part of the cost of purchases; it is debited to the Input GST accounts.",
+    "The supplier's account is credited with the total amount payable, that is, cost plus GST.",
+    "Purchases Account and the Input GST accounts are debited with the column totals at the end of the month."],
+   [("1JRDBVJU_CCw9cQlxfYg8kHDTuZEZI5ey","T.S. Grewal Practical Question 7 (Page 12.51) – Purchases Book with GST","Purchases Book of Kamal, Guwahati with Input CGST, SGST and IGST columns, the reason for the GST charged on each purchase, and posting into the suppliers' accounts, Purchases Account and Input GST accounts, with a brief introduction to GST.","2026-12-17","")])
+
 # ---------------- KERALA PLUS TWO ----------------
 KL = "kerala-plus-two-accountancy"
 ch(KL, "dhse-previous-question-papers-solved", "Kerala Plus Two Accountancy DHSE Previous Question Papers Solved PDF",
@@ -608,15 +620,19 @@ ch(M6, "job-costing-batch-costing-ebq", "MGU B.Com 6th Sem Job Costing and Batch
 
 ch(M6, "corporate-accounting-issue-of-shares", "MGU B.Com 6th Sem Corporate Accounting Issue of Shares Solved PDF (Dr. Jayan)",
    "MGU B.Com Honours 6th Semester – Corporate Accounting: Issue of Shares Solved Illustrations (PDF)",
-   "Issue of shares solved PDF for MGU B.Com Honours 6th semester Corporate Accounting: issue at par and at a premium, under and over-subscription, Dr. Jayan.",
-   "Dr. Jayan textbook illustrations on the issue of shares for MGU B.Com Honours 6th semester Corporate Accounting, solved with journal entries: issue at par, issue at a premium with share issue expenses and the Balance Sheet, under-subscription, and over-subscription with excess applications rejected.",
+   "Issue of shares solved PDF for MGU B.Com Honours 6th semester Corporate Accounting: issue at par and at a premium, over-subscription, forfeiture and re-issue, Dr. Jayan.",
+   "Dr. Jayan textbook illustrations on the issue of shares for MGU B.Com Honours 6th semester Corporate Accounting, solved with journal entries: issue at par, issue at a premium with share issue expenses and the Balance Sheet, under-subscription, over-subscription with excess applications rejected, and forfeiture and re-issue of shares.",
    ["Each call is first debited to its call account and credited to Share Capital, then the money received is debited to Bank.",
     "Premium on issue is credited to Securities Premium Reserve Account, not to Share Capital.",
     "Share issue expenses may be written off against Securities Premium Reserve.",
     "Under-subscription: entries are passed only for the number of shares actually applied for.",
     "Over-subscription with rejection: the money on rejected applications is refunded through the Bank Account.",
+    "On forfeiture, Share Capital is debited with the amount called up, and Forfeited Shares Account is credited with the amount already paid.",
+    "Discount on re-issue is debited to Forfeited Shares Account, and the balance on the re-issued shares goes to Capital Reserve.",
     "In the Balance Sheet, Share Capital and Securities Premium Reserve appear under Shareholders' Funds."],
-   [("1RFBxAaKu4pCJ1PSAkBUwYCSHhumkwGQ-","Issue of Shares – Dr. Jayan Illustrations 7 and 8 (Pages 45 to 48) – Calls in Advance and Calls in Arrear","EverShine Ltd. (calls in advance received with allotment and adjusted against the first and final calls) and Udayam Ltd. (issue at a premium, final call not made, calls in arrear and calls in advance), with journal entries, Balance Sheet and Notes to Accounts.","2026-12-11",""),
+   [("1332P24O-tap1FiaHp5LQ6hCERHnAGcX1","Forfeiture and Re-issue of Shares – Dr. Jayan Illustration 10 (i), (ii) and (iii) (Page 52)","Journal entries for forfeited shares re-issued at par (A Ltd.), at a discount (B Ltd.) and at a premium (C Ltd.), with the profit transferred to Capital Reserve worked out first for one share and then in full.","2026-12-17",""),
+    ("1cZyVuEj7n6hRjxIF2qFxev80VIRGna1U","Forfeiture and Re-issue of Shares – Dr. Jayan Illustration 9 (Page 51)","Standard Manufacturing Company: 2,000 shares forfeited for non-payment of the first and final calls and re-issued at ₹8 per share, with all journal entries, the general form of each entry and the transfer to Capital Reserve.","2026-12-17",""),
+    ("1RFBxAaKu4pCJ1PSAkBUwYCSHhumkwGQ-","Issue of Shares – Dr. Jayan Illustrations 7 and 8 (Pages 45 to 48) – Calls in Advance and Calls in Arrear","EverShine Ltd. (calls in advance received with allotment and adjusted against the first and final calls) and Udayam Ltd. (issue at a premium, final call not made, calls in arrear and calls in advance), with journal entries, Balance Sheet and Notes to Accounts.","2026-12-11",""),
     ("1te8aA1UtbP4PSbB3erxsKmiJnMhm2lUX","Issue of Shares – Dr. Jayan Illustrations 5 and 6 (Pages 41 to 45)","Arathi Ltd. (over-subscription, pro-rata allotment with excess application money adjusted against allotment, final call not made) and Cee Cee Ltd. (partial rejection and pro-rata allotment, calls in arrear, Balance Sheet and Notes to Accounts).","2026-12-04",""),
     ("18-X1h_2KGQnjYClioHtICBDfyDe4QRa_","Issue of Shares – Dr. Jayan Illustrations 1 to 4 (Pages 34 to 40)","Asian Paints Ltd. (issue at par), Spencer Paints Ltd. (issue at a premium, share issue expenses, Bank Account and Balance Sheet), Crompton Greaves Ltd. (under-subscription) and Modern Company (over-subscription, excess applications refunded).","2026-12-03","")])
 
