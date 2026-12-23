@@ -231,6 +231,18 @@ ch(C12, "comparative-common-size-statements", "CBSE Class 12 Comparative and Com
     ("1ix84NRUQm7kYoMbWQQazyCi-GBdfqsik","CBSE 2025 – Common-Size Statement of Profit and Loss, Q21 and Q23","Board questions, solved.","2026-07-10",""),
     ("18PGJ8F1mNCe-1LfUiuB_YFhAEolq0h4a","CBSE 2026 Set 1 – Q31, 31A, 31B, 31C Comparative Statement of Profit and Loss","Board questions and variants, solved.","2026-07-09","")])
 
+ch(C12, "cbse-board-question-papers-solved", "CBSE Class 12 Accountancy Board Question Papers Solved PDF (2026)",
+   "CBSE Class 12 Accountancy – Board Previous Year Question Papers Solved (PDF)",
+   "CBSE Class 12 Accountancy board question paper solved PDF: CBSE 2026 (67/7/1) Questions 1 to 16 with two practice sets on the board pattern for each question.",
+   "Solved CBSE Class 12 Accountancy board question papers, question by question. Each board question is followed by practice problems on the same pattern, covering partnership (admission, retirement, death, change in profit-sharing ratio, dissolution) and company accounts (share capital, forfeiture and reissue, debentures).",
+   ["Read each MCQ fully: a question may ask for a partner's share of goodwill, not the goodwill of the whole firm.",
+    "Any amount paid to a retiring partner over his adjusted capital balance is his share of hidden goodwill.",
+    "Cash and bank balances are not transferred to the Realisation Account on dissolution.",
+    "Interest on capital is an appropriation of profit; it is not allowed when the firm incurs a loss, unless the partnership deed treats it as a charge.",
+    "On reissue of forfeited shares, the balance of Share Forfeiture on the reissued shares, after any reissue discount, is transferred to Capital Reserve.",
+    "Discount on issue of debentures is written off first from Securities Premium, and the balance from the Statement of Profit and Loss."],
+   [("1mOGj1dB5Q7rCTdYNIIT0hHgHGlL-SVZf","CBSE 2026 Board Question Paper (67/7/1) – Questions 1 to 16 Solved with Practice Sets","CBSE Compartment 2026 paper 67/7/1, Questions 1 to 16 solved with working notes, each followed by Practice Sets 2 and 3 on the board pattern: retirement, admission, death, change in profit-sharing ratio, dissolution, fundamentals of partnership, share capital, forfeiture and reissue of shares, and issue of debentures.","2026-12-23","")])
+
 # ---------------- CBSE CLASS 11 ----------------
 C11 = "cbse-class-11-accountancy"
 ch(C11, "adjustments-in-financial-statements", "CBSE Class 11 Adjustments in Preparation of Financial Statements Solved PDF",
@@ -311,17 +323,30 @@ ch(C11, "gst-purchases-book", "CBSE Class 11 GST Purchases Book Solved Questions
     "Purchases Account and the Input GST accounts are debited with the column totals at the end of the month."],
    [("1JRDBVJU_CCw9cQlxfYg8kHDTuZEZI5ey","T.S. Grewal Practical Question 7 (Page 12.51) – Purchases Book with GST","Purchases Book of Kamal, Guwahati with Input CGST, SGST and IGST columns, the reason for the GST charged on each purchase, and posting into the suppliers' accounts, Purchases Account and Input GST accounts, with a brief introduction to GST.","2026-12-17","")])
 
+ch(C11, "gst-sales-book-and-return-books", "CBSE Class 11 GST Sales Book, Purchases Return and Sales Return Book Solved PDF (T.S. Grewal)",
+   "CBSE Class 11 Accountancy – Sales Book and Return Books with GST Solved Questions (PDF)",
+   "CBSE Class 11 Sales Book, Purchases Return Book and Sales Return Book with GST solved PDF: T.S. Grewal practical questions 8, 9 and 10 (pages 12.51–12.52).",
+   "T.S. Grewal practical questions on the Sales Book, Purchases Return Book and Sales Return Book with GST, solved step by step: why CGST and SGST or IGST is charged on each entry, which transactions stay out of these books, and the columnar books with their totals.",
+   ["Sales Book records only credit sales of goods dealt in; cash sales go to the Cash Book.",
+    "Credit sale of an old asset that the business does not deal in is recorded in the Journal Proper, not in the Sales Book.",
+    "Sale within the same State: CGST and SGST are charged. Sale to another State or a Union Territory: IGST is charged.",
+    "Output GST is a liability, not income; it is credited to the Output GST accounts and kept out of Sales Account.",
+    "Returns to suppliers go to the Purchases Return Book (debit note) and returns from customers to the Sales Return Book (credit note), with the GST on them reversed.",
+    "Goods sold for cash and returned are refunded through the Cash Book, not entered in the Sales Return Book."],
+   [("18eDfaEjmEiwYxBd0uK_l-3le7t-zEpQ0","T.S. Grewal Practical Questions 8, 9 and 10 (Pages 12.51–12.52) – Sales Book and Return Books with GST","Sales Book of Ganesh & Co., Kolkata (Q8), Purchases Return Book of Kamla Stores, Delhi (Q9) and Sales Return Book of Raj Computers, Delhi (Q10) with CGST, SGST and IGST columns, the reason for the GST on each entry, and why the sale of an old typewriter and a cash sale return are left out of these books.","2026-12-22","")])
+
 # ---------------- KERALA PLUS TWO ----------------
 KL = "kerala-plus-two-accountancy"
 ch(KL, "dhse-previous-question-papers-solved", "Kerala Plus Two Accountancy DHSE Previous Question Papers Solved PDF",
    "Kerala Plus Two Accountancy – DHSE / HSE Previous Question Papers Solved (PDF)",
-   "Kerala Plus Two Accountancy DHSE previous question papers solved PDF: second terminal 2023, 2024, 2025, first term 2025 and partnership questions.",
-   "Solved Kerala Higher Secondary (DHSE / HSE) Accountancy question papers: second terminal examinations of December 2023, 2024 and 2025 (with the December 2026 question paper), the first term paper of 2025, and partnership questions from earlier board papers.",
+   "Kerala Plus Two Accountancy DHSE previous question papers solved PDF: March 2025 board paper, second terminal 2023, 2024, 2025, first term 2025 and partnership questions.",
+   "Solved Kerala Higher Secondary (DHSE / HSE) Accountancy question papers: partnership questions from the March 2025 board examination, second terminal examinations of December 2023, 2024 and 2025 (with the December 2026 question paper), the first term paper of 2025, and partnership questions from earlier board papers.",
    ["Try each paper within the exam time before opening the solution.",
     "Show working notes for every adjustment; marks are given for steps.",
     "Partnership questions (admission, retirement, death, dissolution) carry a large share of the marks.",
     "Balance every capital and realisation account before moving on."],
-   [("12Pqe371ZKWGy8sLjJ9LLmz4h4Nd6ROsi","HSE Second Terminal Exam December 2026 – Accountancy with Computerised Accounting Question Paper (SY-3550)","The original question paper: Part I Accountancy (partnership, admission, retirement, goodwill) and Part II Computerised Accounting, in English and Malayalam.","2026-12-21","Question paper"),
+   [("1qILzGCQ7-gxvKJLxPWruJeC4BroEfKXf","HSE March 2025 Board Question Paper (SY-450) – Partnership Questions 3, 7, 9, 12–20 Solved","Partnership numericals from the March 2025 Plus Two board paper: goodwill by capitalisation of super profit, interest on capital, new ratio on admission, interest on drawings (product method), adjustment entry for omitted interest on capital, capital adjustment to the new ratio, Realisation Account, retiring partner's loan in instalments, existing goodwill and premium on admission, revaluation with new Balance Sheet, deceased partner's capital account, and dissolution journal entries.","2026-12-23",""),
+    ("12Pqe371ZKWGy8sLjJ9LLmz4h4Nd6ROsi","HSE Second Terminal Exam December 2026 – Accountancy with Computerised Accounting Question Paper (SY-3550)","The original question paper: Part I Accountancy (partnership, admission, retirement, goodwill) and Part II Computerised Accounting, in English and Malayalam.","2026-12-21","Question paper"),
     ("1bi7QRacdwJ45NoEzrKnFTMcfj9ggJIW6","SY-250 Model Question Paper – HSE Second Terminal Pattern (Questions 8–14, 16–20 Solved)","Partnership numericals from the SY-250 model paper: new profit sharing ratio, premium for goodwill retained, accumulated profit and loss on retirement, goodwill on death, super profit and hidden goodwill, revaluation entries, interest on capital and drawings, deceased partner's share of profit, capital adjustment through current accounts, appropriation account, and retiring partner's capital adjustment and new ratio.","2026-12-02",""),
     ("1Eru44qVuhSBcwmH3ODiKql0qqEl4FtUN","Model Question Paper Set 3 – HSE Second Terminal Pattern, December 2026 (Questions 6, 7, 9–12, 14–16 Solved)","Partnership numericals: interest on capital with additional capital, new profit sharing ratio, appropriation account, interest on drawings, premium for goodwill withdrawn, accumulated profit and loss, goodwill by capitalisation of average profit, retiring partner's capital account, and a full admission question with revaluation, capital accounts and new Balance Sheet.","2026-11-25",""),
     ("1xGYsISsNR9ZgM9F1sde75bDef1Cf3ENj","Model Question Paper Set 2 – HSE Second Terminal Pattern, December 2026 (Questions 8–14, 16–20 Solved)","Partnership numericals: new profit sharing ratio, premium for goodwill retained, accumulated profit and loss on retirement, goodwill on death, super profit and hidden goodwill, revaluation entries, interest on capital and drawings, deceased partner's share of profit, capital adjustment through current accounts, appropriation account, and retiring partner's capital adjustment.","2026-11-24",""),
