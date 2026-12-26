@@ -27,7 +27,7 @@ COURSES = [
        extras=[("1d9fhhDO-BGOzXkK9yBbRF-EPnh5M8IpM","MGU B.Com Examination Timetable – Oct–Nov 2026","The university exam schedule.","2026-10-10","")],
        links=[("https://www.goodwillonlinetuition.com/mgu-bcom-honours-income-tax-salary-illustrations","MGU B.Com Honours Income Tax – Salary Illustrations page")]),
   dict(slug="mgu-bcom-6th-semester", name="MGU B.Com Honours – 6th Semester", short="MGU B.Com 6th Sem",
-       blurb="Cost Accounting and Corporate Accounting for MGU B.Com Honours 6th semester: cost sheets, tenders and quotation prices, job costing and issue of shares, solved step by step.",
+       blurb="Cost Accounting, Corporate Accounting and Income Tax for MGU B.Com Honours 6th semester: cost sheets, tenders and quotation prices, job costing, issue of shares and income from business or profession, solved step by step.",
        gulf=False, extras=[]),
   dict(slug="mumbai-university-bcom-costing", name="Mumbai University B.Com – Cost Accounting", short="Mumbai B.Com Costing",
        blurb="Contract costing and process costing problems for Mumbai University B.Com, solved step by step.",
@@ -334,6 +334,19 @@ ch(C11, "gst-sales-book-and-return-books", "CBSE Class 11 GST Sales Book, Purcha
     "Returns to suppliers go to the Purchases Return Book (debit note) and returns from customers to the Sales Return Book (credit note), with the GST on them reversed.",
     "Goods sold for cash and returned are refunded through the Cash Book, not entered in the Sales Return Book."],
    [("18eDfaEjmEiwYxBd0uK_l-3le7t-zEpQ0","T.S. Grewal Practical Questions 8, 9 and 10 (Pages 12.51–12.52) – Sales Book and Return Books with GST","Sales Book of Ganesh & Co., Kolkata (Q8), Purchases Return Book of Kamla Stores, Delhi (Q9) and Sales Return Book of Raj Computers, Delhi (Q10) with CGST, SGST and IGST columns, the reason for the GST on each entry, and why the sale of an old typewriter and a cash sale return are left out of these books.","2026-12-22","")])
+
+ch(C11, "gst-journal-cash-book-set-off", "CBSE Class 11 GST Journal Entries, Cash Book and Set-off Solved PDF (T.S. Grewal)",
+   "CBSE Class 11 Accountancy – Journal Entries, Cash Book and Set-off with GST Solved Questions (PDF)",
+   "CBSE Class 11 GST journal entries, cash book and set-off solved PDF: T.S. Grewal practical questions 1 to 6, 11 and 12 (pages 12.49–12.52).",
+   "T.S. Grewal practical questions on accounting for GST, solved step by step: journal entries with CGST, SGST and IGST, reversal of Input GST on goods not used for business, a two-column Cash Book with GST, and set-off of Input GST against Output GST at the end of the year.",
+   ["Sale or purchase within the same State attracts CGST and SGST; sale or purchase between States attracts IGST.",
+    "When an amount includes GST, GST = Amount × Rate ÷ (100 + Rate).",
+    "Input GST is reversed (credited) on goods withdrawn for personal use, given as charity or free samples, or lost by fire or theft.",
+    "Salaries, depreciation and interest on capital are outside GST, so no GST is recorded on them.",
+    "Input IGST is set off first against Output IGST and then against Output CGST and Output SGST.",
+    "Input CGST is never set off against Output SGST, and Input SGST is never set off against Output CGST."],
+   [("1evyCMYBJK_UXbVVQo7xFh2inN6omTvqz","T.S. Grewal Practical Question 6 (Page 12.51) – Cash Book with GST, with Practice Question","Two-column Cash Book of Sumant, Kochi with GST, working notes for amounts that include GST, why rent carries Input CGST and SGST, the Journal Proper entries, and a similar practice question solved.","2026-12-26",""),
+    ("1aqzz285E3NbfhxzoLX3Se4W22x68fLFA","T.S. Grewal Practical Questions 1 to 6, 11 and 12 (Pages 12.49–12.52) – GST Journal, Cash Book and Set-off","Journal entries with GST (Q1–Q5), including Input GST reversed on drawings, samples, charity and goods lost by fire or theft; the two-column Cash Book of Sumant, Kochi (Q6); and set-off of Input GST against Output GST for Gurman and Naman (Q11, Q12).","2026-12-24","")])
 
 # ---------------- KERALA PLUS TWO ----------------
 KL = "kerala-plus-two-accountancy"
@@ -681,6 +694,18 @@ ch(M6, "contract-costing", "MGU B.Com 6th Sem Contract Costing Solved PDF (Dr. J
     ("11B404ru-3a7IRiNIPLdDCBlfVeTMbXYI","Completed Contract – Dr. Jayan Illustration 1 (Page 143) and Problem 4 (Page 167)","Contract Account and Contractee's Account for a contract completed within the accounting period, with indirect expenses on direct wages, plant depreciation and the whole profit taken to Profit and Loss Account, plus a similar practice question for each, solved.","2026-12-14",""),
     ("1flJtUkIlrY3FvLoKFn18nLdEs3P1D_OH","Contract Costing – Dr. Jayan Short Problems 1 to 6 and Practical Problem 1","Profit to be credited to Profit and Loss Account under the one-third and two-thirds rules, nil profit below one-fourth completion, a completed contract, and Contract Accounts with plant depreciation, materials at site and work uncertified (pages 166–169), solved.","2026-12-12",""),
     ("1__m3pXQjhENviVSdBci3jHXBJuGV7yA8","Contract Costing – Dr. Jayan Illustrations 3 and 4","Contract No. 503 Account with plant depreciation, outstanding wages and one-third of notional profit transferred (Illustration 3, page 145), and a Contract Account with plant and materials lost, plant returned to stores, two-thirds of notional profit transferred and the Balance Sheet extract (Illustration 4).","2026-12-08","")])
+
+ch(M6, "income-tax-business-or-profession", "MGU B.Com 6th Sem Income Tax – Income from Business or Profession Solved PDF (T.J. Joseph)",
+   "MGU B.Com Honours 6th Semester – Income Tax: Income from Business or Profession Solved Illustrations (PDF)",
+   "Income from business or profession solved PDF for MGU B.Com Honours 6th semester Income Tax, AY 2026-27: T.J. Joseph illustrations 4 to 16 (pages 22–34).",
+   "T.J. Joseph illustrations on computing income from business or profession for MGU B.Com Honours 6th semester, assessment year 2026–27, solved: adjusting the net profit for expenses that are not allowed, incomes taxed under other heads, depreciation and stock valuation, and computing professional income of doctors and chartered accountants.",
+   ["Income tax paid or provided for is not a business expense, so it is added back.",
+    "Provision for bad debts is added back; actual bad debts written off are allowed.",
+    "A cash payment of more than ₹10,000 to a person in a day is disallowed in full.",
+    "Personal expenses and drawings are added back.",
+    "Dividend, interest on securities and rent from house property are taxed under other heads, so they are deducted from business profit.",
+    "Only the depreciation allowable under the Income Tax Act is allowed; any excess charged is added back."],
+   [("1CKeOK1HjGlONXLpWFzJQzJi6odozkTcU","Income from Business or Profession – T.J. Joseph Illustrations 4 to 16 (Pages 22–34)","Computation of income from business from the Profit and Loss Account (disallowed expenses, excess depreciation, undervalued stock, cash payments above ₹10,000) and income from profession of a medical practitioner and chartered accountants, with a note on why each item is added, deducted or left out.","2026-12-26","")])
 
 # ---------------- MUMBAI ----------------
 MU = "mumbai-university-bcom-costing"
