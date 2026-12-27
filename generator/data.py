@@ -348,6 +348,18 @@ ch(C11, "gst-journal-cash-book-set-off", "CBSE Class 11 GST Journal Entries, Cas
    [("1evyCMYBJK_UXbVVQo7xFh2inN6omTvqz","T.S. Grewal Practical Question 6 (Page 12.51) – Cash Book with GST, with Practice Question","Two-column Cash Book of Sumant, Kochi with GST, working notes for amounts that include GST, why rent carries Input CGST and SGST, the Journal Proper entries, and a similar practice question solved.","2026-12-26",""),
     ("1aqzz285E3NbfhxzoLX3Se4W22x68fLFA","T.S. Grewal Practical Questions 1 to 6, 11 and 12 (Pages 12.49–12.52) – GST Journal, Cash Book and Set-off","Journal entries with GST (Q1–Q5), including Input GST reversed on drawings, samples, charity and goods lost by fire or theft; the two-column Cash Book of Sumant, Kochi (Q6); and set-off of Input GST against Output GST for Gurman and Naman (Q11, Q12).","2026-12-24","")])
 
+ch(C11, "bank-reconciliation-statement", "CBSE Class 11 Bank Reconciliation Statement Solved Questions PDF (T.S. Grewal)",
+   "CBSE Class 11 Accountancy – Bank Reconciliation Statement Solved Questions (PDF)",
+   "CBSE Class 11 Bank Reconciliation Statement solved PDF: T.S. Grewal practical questions 1 to 11 (pages 13.51–13.53), starting from the Cash Book balance.",
+   "T.S. Grewal practical questions on the Bank Reconciliation Statement, solved step by step: starting from the debit balance as per Cash Book, each item is added or deducted with a plain reason, to arrive at the balance as per Pass Book (Bank Statement).",
+   ["A debit balance in the Cash Book (bank column) and a credit balance in the Pass Book both mean a favourable balance.",
+    "Starting from the Cash Book debit balance, add cheques issued but not presented and deduct cheques deposited but not yet collected.",
+    "Interest credited and amounts deposited directly into the bank are added; bank charges and payments made by the bank are deducted, when not yet in the Cash Book.",
+    "A cheque deposited and dishonoured, but not recorded in the Cash Book, is deducted.",
+    "Receipts side undercast or payments side overcast in the Cash Book is added; receipts side overcast or payments side undercast is deducted.",
+    "When cheques are partly cleared, only the part not presented or not credited by the date of the statement is adjusted."],
+   [("1zyu8o-_E5cUruOf7PEyHGzCN6rKlU9gO","T.S. Grewal Practical Questions 1 to 11 (Pages 13.51–13.53) – Bank Reconciliation Statement","Bank Reconciliation Statements starting from the Cash Book balance, with cheques not presented or not collected, partly cleared cheques, dishonoured cheques, bank charges and interest, direct deposits, errors by the bank, and undercast or overcast Cash Book columns (Q1–Q10); and the add-or-deduct question with reasons (Q11).","2026-12-27","")])
+
 # ---------------- KERALA PLUS TWO ----------------
 KL = "kerala-plus-two-accountancy"
 ch(KL, "dhse-previous-question-papers-solved", "Kerala Plus Two Accountancy DHSE Previous Question Papers Solved PDF",
